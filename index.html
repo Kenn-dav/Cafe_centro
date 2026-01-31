@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café Centro | Tradición desde hace 50 años</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="#">Café Centro</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ubicacion">Ubicación</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-dark text-white">
+    <div class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-7">
+          <span class="badge text-bg-warning text-dark mb-2">50 años en el Centro de Tegucigalpa</span>
+          <h1 class="display-5 fw-bold mb-3">Un café rápido, rico y con historia.</h1>
+          <p class="lead mb-4 text-white-50">
+            Para quienes salen de la oficina: pedí tu favorito, descansá un ratito y seguí tu día.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#productos" class="btn btn-warning btn-lg">Ver productos insignia</a>
+            <a href="#ubicacion" class="btn btn-outline-light btn-lg">Cómo llegar</a>
+          </div>
+          <p class="mt-3 mb-0 small text-white-50">
+            Diseñado Mobile First: se ve perfecto en teléfono y se adapta a tablet/PC.
+          </p>
+        </div>
+
+        <div class="col-12 col-lg-5">
+          <div class="card border-0 shadow-sm">
+            <div class="card-body">
+              <h2 class="h5 fw-bold mb-2">Horarios</h2>
+              <p class="mb-2">Lunes a Viernes: 7:00 AM – 7:00 PM</p>
+              <p class="mb-3">Sábado: 8:00 AM – 5:00 PM</p>
+              <div class="alert alert-warning mb-0">
+                Tip: guardá este sitio y mirá el menú mientras tomás tu café ☕
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="container py-5" id="productos">
+    <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-2 mb-4">
+      <div>
+        <h2 class="fw-bold mb-1">Productos insignia</h2>
+        <p class="text-muted mb-0">15 favoritos (solo cafés).</p>
+      </div>
+      <div class="small text-muted">
+        Precios de ejemplo (L). Ajustalos a lo real.
+      </div>
+    </div>
+
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Espresso intenso, directo y rápido ☕">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Espresso clásico" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-start gap-2">
+              <h3 class="h5 fw-bold mb-1">Espresso clásico</h3>
+              <span class="badge text-bg-warning text-dark">Más pedido</span>
+            </div>
+            <p class="text-muted mb-3">Corto, intenso y perfecto para recargar antes de volver al trabajo.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 55</span>
+              <button class="btn btn-sm btn-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Cremoso y suave, para tomarlo con calma ☁️">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Cappuccino" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Cappuccino</h3>
+            <p class="text-muted mb-3">Espuma cremosa + café equilibrado. Suave pero con carácter.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 75</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Suave y dulcito: vainilla + café ☁️🍦">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Latte vainilla" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Latte vainilla</h3>
+            <p class="text-muted mb-3">Leche caliente con un toque dulce, ideal para tomar lento.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 85</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Café con chocolate: combo ganador 🍫☕">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Moka" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Moka chocolate</h3>
+            <p class="text-muted mb-3">Café con cacao, cremoso y bien antojable.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 90</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Ligero y clásico, para cualquier hora ☕">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Americano" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Americano</h3>
+            <p class="text-muted mb-3">Más ligero, perfecto para acompañar sin empalagar.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 65</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Pequeño pero potente: espresso con espuma ✨">
+          <img src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Macchiato" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Macchiato</h3>
+            <p class="text-muted mb-3">Un espresso con “manchita” de espuma: pequeño pero matador.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 70</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Frío y suave, ideal para medio día 🧊">
+          <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Cold Brew" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Cold Brew</h3>
+            <p class="text-muted mb-3">Frío, suave y menos ácido. Ideal para el calor del mediodía.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 95</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Dulce, frío y bien ‘instagrameable’ 😄">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Frappé" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Frappé</h3>
+            <p class="text-muted mb-3">Helado y dulce. Perfecto para tarde de calor.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 110</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Corto y balanceado: perfecto para pausa rápida ☕">
+          <img src="https://images.unsplash.com/photo-1510627498534-cf7e9002facc?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Cortado" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Cortado</h3>
+            <p class="text-muted mb-3">Espresso “cortado” con leche, balance y sabor.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 70</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Cremoso y fino, como cafetería pro ☕✨">
+          <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Flat White" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Flat White</h3>
+            <p class="text-muted mb-3">Textura cremosa, fuerte pero suave al final.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 90</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Clásico de casa: café con leche 🥛☕">
+          <img src="https://images.unsplash.com/photo-1522012188892-24beb302783d?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Café con leche" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Café con leche</h3>
+            <p class="text-muted mb-3">Balance perfecto para cualquier hora del día.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 60</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Extra cargado para días largos ⚡">
+          <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Doble espresso" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Doble espresso</h3>
+            <p class="text-muted mb-3">El empujón perfecto para volver a la chamba.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 80</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Frío, suave y moderno 🧊☕">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Iced Latte" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Iced Latte</h3>
+            <p class="text-muted mb-3">Café frío con leche, refrescante y suave.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 95</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Dulce y cremoso: caramelo 🍮☕">
+          <img src="https://images.unsplash.com/photo-1542372147193-a7aca54189cd?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Latte caramelo" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Latte caramelo</h3>
+            <p class="text-muted mb-3">Un toque dulce para consentirte sin perder el café.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 95</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm" role="button" data-bs-toggle="tooltip" data-bs-title="Aromático y suave, para variar 🍂☕">
+          <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?auto=format&fit=crop&w=1200&q=70"
+               class="card-img-top" alt="Latte canela" loading="lazy" style="height:190px; object-fit:cover;">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-1">Latte canela</h3>
+            <p class="text-muted mb-3">Suave con un toque especiado, ideal para tarde tranquila.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-semibold">L 90</span>
+              <button class="btn btn-sm btn-outline-dark" type="button">Ver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <section class="container pb-5" id="ubicacion">
+    <div class="card shadow-sm border-0">
+      <div class="card-body p-4">
+        <h2 class="h4 fw-bold mb-2">Ubicación</h2>
+        <p class="text-muted mb-3">
+          Centro de Tegucigalpa.  Ideal para peatones que salen de oficinas y buscan un buen café rápido.
+        </p>
+        <div class="row g-3">
+          <div class="col-12 col-md-6">
+            <div class="p-3 bg-body-tertiary rounded">
+              <div class="fw-semibold">Dirección</div>
+              <div class="text-muted">Frente a Metro Moll</div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="p-3 bg-body-tertiary rounded">
+              <div class="fw-semibold">Contacto</div>
+              <div class="text-muted" id="contacto">WhatsApp: +504 9459-1830 · Instagram: @cafecentro</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white">
+    <div class="container py-4 d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
+      <div class="small text-white-50">© 2026 Café Centro — Tradición y buen café.</div>
+      <div class="small">
+        <a class="link-light link-underline-opacity-0 link-underline-opacity-100-hover" href="#productos">Productos</a>
+        <span class="text-white-50 mx-2">•</span>
+        <a class="link-light link-underline-opacity-0 link-underline-opacity-100-hover" href="#ubicacion">Ubicación</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    [...tooltipTriggerList].map(el => new bootstrap.Tooltip(el));
+  </script>
+
+</body>
+</html>
